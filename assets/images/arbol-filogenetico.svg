@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1020" role="img" aria-labelledby="title desc">
+<title id="title">Árbol filogenético humano con Australopithecus usiku</title>
+<desc id="desc">Esquema temporal de distintos homininos, australopitecinos, parántropos y humanos. Australopithecus usiku aparece en azul como continuación propuesta de Australopithecus sediba.</desc>
+<defs>
+ <style>
+ .axis{font:700 22px Arial,sans-serif;fill:#f1f5f7}.small{font:italic 18px Arial,sans-serif;fill:#f5f7f6}.tiny{font:italic 14px Arial,sans-serif;fill:#e9f0f2}.group{font:italic 700 27px Arial,sans-serif;opacity:.9}.grid{stroke:#eef4f7;stroke-width:1.5;opacity:.26}.blue{fill:#3975a8;stroke:#a8cbed;stroke-width:3}.green{fill:#536d3f;stroke:#d0dfb8;stroke-width:3}.grey{fill:#697b87;stroke:#d1dce1;stroke-width:3}.purple{fill:#6d5788;stroke:#d9c8eb;stroke-width:3}.branch{fill:none;stroke:#edf4f7;stroke-width:2;opacity:.62}.new{fill:#4b91c3;stroke:#d7edff;stroke-width:4}.newtext{font:italic 700 22px Arial,sans-serif;fill:#eaf5ff}
+ </style>
+</defs>
+<!-- Fondo transparente: permite que se vea el gradiente del artículo -->
+<path d="M0 28H1320l38 30-38 30H0Z" fill="#203c52" stroke="#d7e5ed" stroke-width="2"/>
+<text x="24" y="62" font-family="Arial" font-size="29" font-weight="700" fill="#f4f6f5">Antigüedad (millones de años)</text>
+<g class="axis" text-anchor="middle"><text x="40" y="120">7</text><text x="235" y="120">6</text><text x="430" y="120">5</text><text x="625" y="120">4</text><text x="820" y="120">3</text><text x="1015" y="120">2</text><text x="1210" y="120">1</text><text x="1360" y="120">0</text></g>
+<g class="grid"><path d="M40 135V960M235 135V960M430 135V960M625 135V960M820 135V960M1015 135V960M1210 135V960M1360 135V960"/></g>
+<!-- áreas de grandes grupos -->
+<path d="M0 300Q130 210 310 255T470 470Q330 580 120 520T0 500Z" fill="#aebbc4" opacity=".13"/>
+<path d="M610 180Q700 95 890 150T1050 145Q1115 145 1175 195Q1135 225 1040 225Q1020 330 1010 520Q970 690 770 720T570 510Z" fill="#4c8fc7" opacity=".2"/>
+<path d="M780 690Q920 620 1100 700T1110 940Q930 1000 790 930T780 690Z" fill="#987ab3" opacity=".17"/>
+<path d="M950 260Q1120 220 1320 245T1380 820Q1260 950 1070 860T970 420Q950 340 950 260Z" fill="#879d68" opacity=".15"/>
+<text class="group" x="130" y="250" fill="#d6e0e5">Primeros homininos</text><text class="group" x="635" y="430" fill="#a9d4f5">Australopitecinos</text><text class="group" x="810" y="785" fill="#d9c7eb">Parántropos</text><text class="group" x="1170" y="155" fill="#d3e2be">Humanos</text>
+<!-- primeros homininos -->
+<rect class="grey" x="8" y="405" width="185" height="34"/><text class="small" x="8" y="382">Sahelanthropus</text><text class="small" x="8" y="402">tchadensis</text>
+<rect class="grey" x="225" y="525" width="28" height="34"/><text class="small" x="190" y="505">Orrorin</text><text class="small" x="190" y="525">tugenensis</text>
+<rect class="grey" x="280" y="370" width="115" height="36"/><text class="small" x="275" y="326">Ardipithecus</text><text class="small" x="275" y="348">kadabba</text>
+<rect class="grey" x="510" y="370" width="28" height="36"/><text class="small" x="440" y="326">Ardipithecus</text><text class="small" x="440" y="348">ramidus</text>
+<!-- australopitecinos -->
+<rect class="blue" x="735" y="165" width="220" height="36"/><text class="small" x="735" y="225">Au. africanus</text>
+<rect class="blue" x="1005" y="165" width="30" height="36"/><text class="small" x="950" y="225">Au. sediba</text>
+<!-- continuación propuesta de sediba -->
+<path d="M1035 183 H1055" fill="none" stroke="#a9d9ff" stroke-width="5" stroke-linecap="round"/>
+<rect class="new" x="1055" y="165" width="68" height="36" rx="2"/><text class="newtext" x="1055" y="155">Au. usiku</text>
+<rect class="blue" x="720" y="290" width="68" height="36"/><text class="small" x="710" y="350">Kenyanthropus</text><text class="small" x="710" y="372">platyops</text>
+<rect class="blue" x="650" y="525" width="85" height="36"/><text class="small" x="640" y="505">Au. anamensis</text>
+<rect class="blue" x="735" y="570" width="205" height="38"/><text class="small" x="755" y="635">Au. afarensis</text>
+<rect class="blue" x="900" y="680" width="32" height="36"/><text class="small" x="865" y="735">Au. garhi</text>
+<rect class="blue" x="775" y="755" width="105" height="36"/><text class="small" x="700" y="820">Au. bahrelghazali</text>
+<!-- paranthropus -->
+<rect class="purple" x="865" y="855" width="100" height="36"/><text class="small" x="845" y="925">P. aethiopicus</text>
+<rect class="purple" x="1015" y="800" width="130" height="36"/><text class="small" x="1145" y="827">P. robustus</text>
+<rect class="purple" x="980" y="945" width="165" height="36"/><text class="small" x="1010" y="1005">P. boisei</text>
+<!-- humanos -->
+<rect class="green" x="945" y="275" width="160" height="36"/><text class="small" x="1115" y="301">H. rudolfensis</text>
+<rect class="green" x="1015" y="335" width="92" height="36"/><text class="small" x="1115" y="361">H. habilis</text>
+<rect class="green" x="1270" y="335" width="58" height="36"/><text class="small" x="1260" y="320">H. naledi</text>
+<rect class="green" x="1235" y="410" width="105" height="36"/><text class="small" x="1190" y="400">H. floresiensis</text>
+<rect class="green" x="1305" y="480" width="30" height="36"/><text class="small" x="1250" y="470">H. luzonensis</text>
+<rect class="green" x="1015" y="520" width="365" height="36"/><text class="small" x="1120" y="505">H. erectus</text>
+<rect class="green" x="1265" y="570" width="58" height="36"/><text class="small" x="1328" y="595">H. longi</text>
+<rect class="green" x="1205" y="630" width="60" height="36"/><text class="small" x="1100" y="655">H. antecessor</text>
+<rect class="green" x="1265" y="700" width="72" height="36"/><text class="small" x="1115" y="730">H. neanderthalensis</text>
+<rect class="green" x="1225" y="765" width="65" height="36"/><text class="small" x="1090" y="795">H. heidelbergensis</text>
+<rect class="green" x="1200" y="825" width="80" height="36"/><text class="small" x="1100" y="855">H. rhodesiensis</text>
+<rect class="green" x="1240" y="900" width="70" height="36"/><text class="small" x="1190" y="890">H. sapiens</text>
+<!-- relaciones esquemáticas -->
+<g class="branch"><path d="M955 183 C990 190 985 285 1015 292M940 590 C1000 590 1000 540 1015 538M940 590 C980 640 1000 650 1205 648M880 773 C950 760 970 830 1015 818M735 545 C770 530 780 480 820 450M940 590 C950 670 900 700 900 680"/></g>
+<text x="25" y="995" font-family="Arial" font-size="14" fill="#d5e1e7">Esquema temporal adaptado a partir de la imagen de referencia. La posición de Au. usiku es una incorporación propuesta para este trabajo.</text>
+</svg>
