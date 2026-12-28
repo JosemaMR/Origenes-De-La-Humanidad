@@ -1832,3 +1832,39 @@ body.is-laura-view {
 .article-view--laura #laura-shanidar .prose i {
   color: #fff3df !important;
 }
+
+
+
+/* LAURA — texto blanco desde la primera fotografía en adelante. */
+
+/* Leyenda de la fotografía 01. */
+.article-view--laura .laura-warm-content > #laura-denticion > figure.laura-figure figcaption {
+  color: #fff3df !important;
+}
+
+/* Texto posterior a la fotografía 01: Sterkfontein. */
+.article-view--laura .laura-warm-content > #laura-denticion > .prose.laura-prose-following,
+.article-view--laura .laura-warm-content > #laura-denticion > .prose.laura-prose-following p,
+.article-view--laura .laura-warm-content > #laura-denticion > .prose.laura-prose-following i {
+  color: #fff3df !important;
+}
+
+/* Shanidar: todos los párrafos en blanco. */
+.article-view--laura .laura-warm-content > #laura-shanidar > .prose.reveal,
+.article-view--laura .laura-warm-content > #laura-shanidar > .prose.reveal p,
+.article-view--laura .laura-warm-content > #laura-shanidar > .prose.reveal i {
+  color: #fff3df !important;
+}
+
+/* Leyenda de la fotografía 02. */
+.article-view--laura .laura-warm-content > #laura-shanidar > figure.laura-figure figcaption {
+  color: #fff3df !important;
+}
+
+/* Arte rupestre y conclusión. */
+.article-view--laura .laura-warm-content > #laura-arte .prose,
+.article-view--laura .laura-warm-content > #laura-arte .prose p,
+.article-view--laura .laura-warm-content > #laura-conclusion .prose,
+.article-view--laura .laura-warm-content > #laura-conclusion .prose p {
+  color: #fff3df !important;
+}
