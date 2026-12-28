@@ -1813,3 +1813,12 @@ body.is-laura-view {
 .article-view--laura .laura-warm-content > #laura-conclusion .prose p {
   color: #fff3df !important;
 }
+
+
+/* LAURA — texto oscuro en todo el apartado de dentición. */
+.article-view--laura #laura-denticion .prose,
+.article-view--laura #laura-denticion .prose p,
+.article-view--laura #laura-denticion .prose i,
+.article-view--laura #laura-denticion .prose strong {
+  color: #302e27 !important;
+}
