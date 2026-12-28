@@ -1781,66 +1781,6 @@ body.is-laura-view {
   }
 }
 
-/* LAURA — contraste definitivo del apartado de dentición. */
-
-/* Mantener el texto negro en todo el apartado, incluido el párrafo de los rayos X. */
-.article-view--laura #laura-denticion .prose,
-.article-view--laura #laura-denticion .prose p,
-.article-view--laura #laura-denticion .prose i,
-.article-view--laura #laura-denticion .prose strong {
-  color: #302e27 !important;
-}
-
-/* Leyenda de la fotografía de dentición. */
-.article-view--laura #laura-denticion figcaption {
-  color: #514638 !important;
-}
-
-.article-view--laura #laura-denticion figcaption > span {
-  color: #94652c !important;
-}
-
-/* Texto oscuro también en fuego y Shanidar. */
-.article-view--laura #laura-fuego .prose,
-.article-view--laura #laura-fuego .prose p,
-.article-view--laura #laura-shanidar .prose,
-.article-view--laura #laura-shanidar .prose p {
-  color: #302e27 !important;
-}
-
-/* Texto marfil desde el arte rupestre. */
-.article-view--laura #laura-arte .prose,
-.article-view--laura #laura-arte .prose p,
-.article-view--laura #laura-conclusion .prose,
-.article-view--laura #laura-conclusion .prose p {
-  color: #fff3df !important;
-}
-
-
-/* LAURA — texto blanco en Sterkfontein y reconstrucción de Shanidar. */
-
-/* Apartado de dentición: párrafos posteriores a la primera fotografía. */
-.article-view--laura #laura-denticion .laura-prose-following,
-.article-view--laura #laura-denticion .laura-prose-following p,
-.article-view--laura #laura-denticion .laura-prose-following i {
-  color: #fff3df !important;
-}
-
-/* Apartado de Shanidar: ambos párrafos en blanco. */
-.article-view--laura #laura-shanidar .prose,
-.article-view--laura #laura-shanidar .prose p,
-.article-view--laura #laura-shanidar .prose i {
-  color: #fff3df !important;
-}
-
-
-
-/* LAURA — texto blanco desde la primera fotografía en adelante. */
-
-/* Leyenda de la fotografía 01. */
-.article-view--laura .laura-warm-content > #laura-denticion > figure.laura-figure figcaption {
-  color: #fff3df !important;
-}
 
 /* Texto posterior a la fotografía 01: Sterkfontein. */
 .article-view--laura .laura-warm-content > #laura-denticion > .prose.laura-prose-following,
@@ -1866,5 +1806,39 @@ body.is-laura-view {
 .article-view--laura .laura-warm-content > #laura-arte .prose p,
 .article-view--laura .laura-warm-content > #laura-conclusion .prose,
 .article-view--laura .laura-warm-content > #laura-conclusion .prose p {
+  color: #fff3df !important;
+}
+
+
+/* ==========================================================
+   LAURA — TEXTO BLANCO DESDE LA PRIMERA FOTOGRAFÍA
+   ========================================================== */
+
+/* Leyenda de la fotografía 01. */
+html body .article-view--laura .laura-warm-content #laura-denticion > figure.laura-figure figcaption,
+html body .article-view--laura .laura-warm-content #laura-denticion > figure.laura-figure figcaption span {
+  color: #fff3df !important;
+}
+
+/* Todo el texto que aparece después de la primera fotografía:
+   incluye los dos párrafos sobre Sterkfontein. */
+html body .article-view--laura .laura-warm-content #laura-denticion > figure.laura-figure ~ .prose,
+html body .article-view--laura .laura-warm-content #laura-denticion > figure.laura-figure ~ .prose *,
+html body .article-view--laura .laura-warm-content #laura-denticion > figure.laura-figure ~ .prose p {
+  color: #fff3df !important;
+}
+
+/* Todo el texto del apartado de Shanidar. */
+html body .article-view--laura .laura-warm-content #laura-shanidar .prose,
+html body .article-view--laura .laura-warm-content #laura-shanidar .prose *,
+html body .article-view--laura .laura-warm-content #laura-shanidar .laura-figure figcaption {
+  color: #fff3df !important;
+}
+
+/* Arte rupestre y conclusión. */
+html body .article-view--laura .laura-warm-content #laura-arte .prose,
+html body .article-view--laura .laura-warm-content #laura-arte .prose *,
+html body .article-view--laura .laura-warm-content #laura-conclusion .prose,
+html body .article-view--laura .laura-warm-content #laura-conclusion .prose * {
   color: #fff3df !important;
 }
