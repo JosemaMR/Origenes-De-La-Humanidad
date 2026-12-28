@@ -1782,23 +1782,34 @@ body.is-laura-view {
 }
 
 
-/* LAURA — contraste progresivo entre fondo y tipografía. */
+/* LAURA — mantener texto oscuro durante más recorrido del gradiente. */
 
-/* Inicio del gradiente: tonos claros con texto oscuro. */
 .article-view--laura .laura-warm-content > #laura-fuego .prose,
-.article-view--laura .laura-warm-content > #laura-fuego .prose p {
-  color: #484438 !important;
+.article-view--laura .laura-warm-content > #laura-fuego .prose p,
+.article-view--laura .laura-warm-content > #laura-denticion .prose,
+.article-view--laura .laura-warm-content > #laura-denticion .prose p,
+.article-view--laura .laura-warm-content > #laura-shanidar .prose,
+.article-view--laura .laura-warm-content > #laura-shanidar .prose p {
+  color: #302e27 !important;
 }
 
-/* A partir de la zona naranja: texto claro. */
-.article-view--laura .laura-warm-content > .laura-essay-part:not(#laura-fuego) .prose,
-.article-view--laura .laura-warm-content > .laura-essay-part:not(#laura-fuego) .prose p {
+/* También mantenemos oscuras las leyendas de las primeras fotografías. */
+.article-view--laura .laura-warm-content > #laura-fuego .laura-figure figcaption,
+.article-view--laura .laura-warm-content > #laura-denticion .laura-figure figcaption,
+.article-view--laura .laura-warm-content > #laura-shanidar .laura-figure figcaption {
+  color: #514638 !important;
+}
+
+.article-view--laura .laura-warm-content > #laura-fuego .laura-figure figcaption > span,
+.article-view--laura .laura-warm-content > #laura-denticion .laura-figure figcaption > span,
+.article-view--laura .laura-warm-content > #laura-shanidar .laura-figure figcaption > span {
+  color: #94652c !important;
+}
+
+/* Desde el arte rupestre, texto marfil sobre el fondo oscuro. */
+.article-view--laura .laura-warm-content > #laura-arte .prose,
+.article-view--laura .laura-warm-content > #laura-arte .prose p,
+.article-view--laura .laura-warm-content > #laura-conclusion .prose,
+.article-view--laura .laura-warm-content > #laura-conclusion .prose p {
   color: #fff3df !important;
-}
-
-/* La bibliografía conserva el contraste claro sobre el fondo oscuro. */
-.article-view--laura .laura-warm-content .laura-bibliography,
-.article-view--laura .laura-warm-content .laura-bibliography .bibliography-list p,
-.article-view--laura .laura-warm-content .laura-bibliography .bibliography-list strong {
-  color: #f0dfc8 !important;
 }
