@@ -1686,66 +1686,94 @@ body.is-laura-view .primary-nav .nav-reference {
 }
 
 
-/* LAURA — el fondo cálido queda confinado al bloque del ensayo que empieza en el apartado del fuego. */
+/* LAURA — gradiente cálido con transición progresiva desde el papel. */
 body.is-laura-view {
   background: var(--paper) !important;
 }
+
 .article-view--laura {
   background: var(--paper) !important;
   background-image: none !important;
 }
+
 .article-view--laura .laura-article-shell,
 .article-view--laura .laura-article-content {
   background: transparent !important;
   background-image: none !important;
 }
+
 .article-view--laura .laura-warm-content {
   position: relative;
   isolation: isolate;
   margin-top: 20px;
   padding: clamp(22px, 2.8vw, 36px) clamp(18px, 2.8vw, 38px) 44px;
-  background: linear-gradient(180deg,
-    #bd713d 0%,
-    #a85b32 20%,
-    #88492e 43%,
-    #63392b 68%,
-    #392923 88%,
-    #211e1c 100%);
+
+  background: linear-gradient(
+    180deg,
+    #f1ecdf 0%,
+    #f1ecdf 2%,
+    #efe7d7 6%,
+    #ebdcc6 10%,
+    #e4c9a9 15%,
+    #dcb28a 20%,
+    #d39b6c 26%,
+    #c98556 32%,
+    #bd713d 39%,
+    #a85b32 56%,
+    #88492e 73%,
+    #63392b 88%,
+    #392923 96%,
+    #211e1c 100%
+  );
+
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
 }
+
 .article-view--laura .laura-warm-content .prose,
 .article-view--laura .laura-warm-content .prose p {
   color: #fff3df !important;
 }
+
 .article-view--laura .laura-warm-content .laura-figure figcaption {
   color: #f0dfc8 !important;
 }
+
 .article-view--laura .laura-warm-content .laura-figure figcaption > span {
   color: #f0b36e !important;
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography {
   color: #fff3df;
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .article-section__heading h2,
 .article-view--laura .laura-warm-content .laura-bibliography .article-section__heading h2 em {
   color: #fff3df !important;
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .section-overline,
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list p,
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list strong {
   color: #f0dfc8 !important;
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list {
   border-top-color: rgba(240,223,200,.32);
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list li {
   border-color: rgba(240,223,200,.18);
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list__number {
   color: #f0b36e !important;
 }
+
 .article-view--laura .laura-warm-content .laura-bibliography .bibliography-list a {
   color: #ffd19a !important;
 }
+
 @media (max-width: 640px) {
   .article-view--laura .laura-warm-content {
     margin-top: 16px;
