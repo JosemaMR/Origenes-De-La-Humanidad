@@ -1780,3 +1780,25 @@ body.is-laura-view {
     padding: 22px 16px 34px;
   }
 }
+
+
+/* LAURA — contraste progresivo entre fondo y tipografía. */
+
+/* Inicio del gradiente: tonos claros con texto oscuro. */
+.article-view--laura .laura-warm-content > #laura-fuego .prose,
+.article-view--laura .laura-warm-content > #laura-fuego .prose p {
+  color: #484438 !important;
+}
+
+/* A partir de la zona naranja: texto claro. */
+.article-view--laura .laura-warm-content > .laura-essay-part:not(#laura-fuego) .prose,
+.article-view--laura .laura-warm-content > .laura-essay-part:not(#laura-fuego) .prose p {
+  color: #fff3df !important;
+}
+
+/* La bibliografía conserva el contraste claro sobre el fondo oscuro. */
+.article-view--laura .laura-warm-content .laura-bibliography,
+.article-view--laura .laura-warm-content .laura-bibliography .bibliography-list p,
+.article-view--laura .laura-warm-content .laura-bibliography .bibliography-list strong {
+  color: #f0dfc8 !important;
+}
