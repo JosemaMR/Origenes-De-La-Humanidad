@@ -1815,3 +1815,20 @@ body.is-laura-view {
 .article-view--laura #laura-conclusion .prose p {
   color: #fff3df !important;
 }
+
+
+/* LAURA — texto blanco en Sterkfontein y reconstrucción de Shanidar. */
+
+/* Apartado de dentición: párrafos posteriores a la primera fotografía. */
+.article-view--laura #laura-denticion .laura-prose-following,
+.article-view--laura #laura-denticion .laura-prose-following p,
+.article-view--laura #laura-denticion .laura-prose-following i {
+  color: #fff3df !important;
+}
+
+/* Apartado de Shanidar: ambos párrafos en blanco. */
+.article-view--laura #laura-shanidar .prose,
+.article-view--laura #laura-shanidar .prose p,
+.article-view--laura #laura-shanidar .prose i {
+  color: #fff3df !important;
+}
